@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purchase Tickets</title>
+    <link rel="stylesheet" href="../public/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Purchase Concert Tickets</h1>
+        <form id="purchaseForm">
+            <label for="ticketType">Select Ticket Type:</label>
+            <select id="ticketType" name="ticketType" required>
+                <option value="">--Select--</option>
+                <option value="general">General Admission</option>
+                <option value="vip">VIP Admission</option>
+            </select>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min="1" required>
+
+            <button type="submit">Purchase Tickets</button>
+        </form>
+        <div id="message"></div>
+    </div>
+
+    <script src="../public/js/app.js"></script>
+</body>
+</html>
